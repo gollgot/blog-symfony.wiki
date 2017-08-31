@@ -1,4 +1,3 @@
-# API
 I created a custom REST API, I will describe all specifics things you need to now to understand and continue this project. All API source files are in the `src/ApiBundle` folder.
 
 ## Routes and Versionning
