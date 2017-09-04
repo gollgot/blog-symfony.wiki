@@ -23,4 +23,4 @@ I created the `ApiBundle/Helpers/apiHelpers.php` file to help in specific situat
 - getTokenError(...) : To check if a Token was pass in the http header and check if his valid. I use it to secure all api actions (in controllers) which need token authentification.
 
 ## Public / Private API paths
-Follow [this link to](https://github.com/gollgot/blog-symfony#api) show API paths.
+Follow [this link](https://github.com/gollgot/blog-symfony#api) to show API paths.
