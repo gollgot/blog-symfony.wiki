@@ -16,5 +16,11 @@ I used a basic authentication mixed to a token method to authenticate a user to 
 
 After that, the server send a unique token. For all private API calls, the user must pass this token in the http header **x-Auth-Token** in place of his credentials, so this time this is more secure. The token is valid only for 24 hours, so if the token will expired, a specific expiration error will display and the user have to authenticate again.
 
-## Swagger
-TO DO
+## Helpers
+I created the `ApiBundle/Helpers/apiHelpers.php` file to help in specific situations, I use it essentially on the AuthController. It contains two methods : 
+
+- displayError(...) : To display an error in xml or json, with a message and http code.
+- getTokenError(...) : To check if a Token was pass in the http header and check if his valid. I use it to secure all api actions (in controllers) which need token authentification.
+
+## Public / Private API paths
+Follow [this link to](https://github.com/gollgot/blog-symfony#api) show API paths.
