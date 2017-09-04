@@ -34,5 +34,10 @@ These ressouces are private. To access them, you must have an account on the web
   - Params : name = name | content = name of the categorie you want to create
 
 
+## Private API : Authentication method
+I used a basic authentication mixed to a token method to authenticate a user to the private part of the API. The user calls **myUrl/api/v1/auth** and set a header request "Authorization" with the content : **Basic base64(username:password)** this will create a string like this -> Basic dGVzdDp0ZXN0 which contains the user0s credentials. This is not the must secure way so you have to use it over HTTPS.
+
+After that, the server send a unique token. For all private API calls, the user pass this token in the http header **x-Auth-Token** in place of his credentials, so this time this is more secure. The token is valid only for 24 hours, so the if the token will expired, a specific expiration error will display and the user have to authenticate again.
+
 ## Swagger
 TO DO
